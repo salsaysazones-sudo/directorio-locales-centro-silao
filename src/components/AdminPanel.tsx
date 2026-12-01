@@ -820,7 +820,7 @@ function ProductsManagerDialog({
 
         {/* Indicador de plan y límite */}
         {(() => {
-          const limit = business.plan === 'premium' ? 20 : 5
+          const limit = business.plan === 'premium' ? 30 : 5
           const isAtLimit = products.length >= limit
           const isPremium = business.plan === 'premium'
           return (

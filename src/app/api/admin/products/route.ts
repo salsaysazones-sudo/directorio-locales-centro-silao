@@ -8,7 +8,7 @@ function checkAuth(req: NextRequest) {
 }
 
 const FREE_PLAN_LIMIT = 5
-const PREMIUM_PLAN_LIMIT = 20
+const PREMIUM_PLAN_LIMIT = 30
 
 // Crear producto
 export async function POST(req: NextRequest) {
